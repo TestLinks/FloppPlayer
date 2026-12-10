@@ -96,15 +96,7 @@ Para ejecutar las pruebas:
 - [Coil](https://coil-kt.github.io/coil/) para las portadas
 - [Haze](https://github.com/chrisbanes/haze) para el efecto cristal
 - [Feather Icons](https://feathericons.com/) para los iconos
-- [Open Bot Avatar](https://dominikscholz.github.io/open-bot-avatar/) para las animaciones de Lynx y Kola Nose
 
-## Publicar una versión
-
-1. En `app/build.gradle.kts`, sube `versionCode` y `versionName`.
-2. Compila el APK de release.
-3. Crea una release en GitHub con el tag `v` + versionName (por ejemplo `v0.1.0-alpha.7`) y adjunta el `.apk`.
-
-La app solo se actualiza si el `versionCode` nuevo es mayor y el APK está firmado con la misma llave que la versión instalada.
 
 ## Créditos
 
