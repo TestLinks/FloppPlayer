@@ -72,23 +72,6 @@ FloppPlayer revisa las [releases de este repositorio](https://github.com/TestLin
 
 Después de la primera instalación ya no hace falta repetir estos pasos: la app te avisará de las nuevas versiones.
 
-## Compilar desde el código
-
-Necesitas **JDK 17** y el **Android SDK** (API 34).
-
-```bash
-git clone https://github.com/TestLinks/FloppPlayer.git
-cd FloppPlayer
-./gradlew assembleRelease
-```
-
-El APK queda en `app/build/outputs/apk/release/app-release.apk`.
-
-Para ejecutar las pruebas:
-
-```bash
-./gradlew testDebugUnitTest
-```
 
 ### Hecho con
 - [Kotlin](https://kotlinlang.org/) y [Jetpack Compose](https://developer.android.com/jetpack/compose)
