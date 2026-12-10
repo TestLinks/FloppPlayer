@@ -26,10 +26,10 @@ Y en toda la app te acompaña **Lynx**, un lince café que surfea la barra de pr
 ## Capturas
 
 <div align="center">
-  <img src="docs/screenshots/buscador.png" width="200" alt="Buscador con filtro Canciones y Videos" />
-  <img src="docs/screenshots/ajustes.png" width="200" alt="Ajustes con colores de acento" />
-  <img src="docs/screenshots/actualizacion.png" width="200" alt="Actualizaciones desde GitHub" />
-  <img src="docs/screenshots/creditos.png" width="200" alt="Créditos" />
+  <img src="https://file.garden/alVrmPF1qmak3SyZ/FloppPlayer/buscador.png" width="200" alt="Buscador con filtro Canciones y Videos" />
+  <img src="https://file.garden/alVrmPF1qmak3SyZ/FloppPlayer/ajustes.png" width="200" alt="Ajustes con colores de acento" />
+  <img src="https://file.garden/alVrmPF1qmak3SyZ/FloppPlayer/actualizacion.png" width="200" alt="Actualizaciones desde GitHub" />
+  <img src="https://file.garden/alVrmPF1qmak3SyZ/FloppPlayer/creditos.png" width="200" alt="Créditos" />
 </div>
 
 ## Funciones
