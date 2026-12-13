@@ -1,9 +1,10 @@
-## FloppPlayer 0.1.0-alpha.16 — Spotify Fix Update
+## FloppPlayer 0.1.0-alpha.17 — Spotify Fix V2
 
 ### Correcciones y mejoras
 
-- **Respaldo completo para Spotify, YT Music y YT normal:** las canciones de Spotify ahora comparten todo el motor multi-fuente (9 clientes InnerTube, BotGuard `poToken` vía WebView, descifrado JS, protocolo SABR/UMP, Piped/Invidious, JioSaavn a 320 kbps y búsqueda de espejo en YT Music y YT normal), con invalidación automática de emparejamientos fallidos.
-- **Pantalla de carga de Lynx en Spotify y YouTube:** Lynx aparece a pantalla completa con contador en vivo de clientes solo cuando la pista actual está cargando, nunca mientras ya hay música sonando ni durante precargas en segundo plano.
+- **Corrección de cortes a mitad de canción (Spotify, YT Music y YT normal):** los fragmentos HTTP ahora son de 2 MB (4 veces menos reconexiones en mitad de la canción) y reintentan automáticamente errores transitorios de red antes de interrumpir el audio.
+- **Recuperación inteligente en Spotify sin perder la canción:** ante un corte en mitad de una pista de Spotify, FloppPlayer cambia primero de cliente/fuente manteniendo el mismo video y la posición exacta antes de re-emparejar.
+- **Animación «Arreglando tu canción...» con Lynx:** cuando una canción se corta y el reproductor la está recuperando, Lynx aparece con una animación distinta (`LynxMood.THINKING`, balanceo y aura ámbar) mostrando en vivo con cuántos clientes está intentando reconectar.
 - **Respaldo multi-fuente en YouTube:** si una transmisión falla, FloppPlayer cambia automáticamente entre distintos clientes de YouTube, BotGuard `poToken` vía WebView, descifrado JS (`signatureCipher` y parámetro `n`), protocolo SABR/UMP, instancias alternativas (Piped e Invidious), respaldo externo en JioSaavn a 320 kbps y una versión espejo de la misma canción.
 - **Salto automático ante pistas no disponibles:** cuando ninguna fuente logra reproducir una canción, el reproductor pasa automáticamente a la siguiente pista de la cola sin quedarse detenido ni entrar en bucles si no hay conexión.
 - **Prevención de cortes y botón Play siempre activo:** verifica los enlaces de audio antes de iniciar la reproducción, prioriza las fuentes sanas, limpia fragmentos dañados de caché, detecta transmisiones colgadas al cargar y recupera la reproducción desde cero al pulsar **Play**.
